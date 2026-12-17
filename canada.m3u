@@ -1,0 +1,152 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_CA1.xml.gz"
+#EXTINF:-1 tvg-id="CBLTDT.ca" tvg-name="CBC Toronto" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="1" tvg-country="CA" group-title="CA | National",CBC Toronto
+https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8
+#EXTINF:-1 tvg-id="CBUTDT.ca" tvg-name="CBC Vancouver" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="2" tvg-country="CA" group-title="CA | National",CBC Vancouver
+https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master5.m3u8
+#EXTINF:-1 tvg-id="CBRTDT.ca" tvg-name="CBC Calgary" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="3" tvg-country="CA" group-title="CA | National",CBC Calgary
+https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8
+#EXTINF:-1 tvg-id="CBXTDT.ca" tvg-name="CBC Edmonton" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="4" tvg-country="CA" group-title="CA | National",CBC Edmonton
+https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8
+#EXTINF:-1 tvg-id="CBOTDT.ca" tvg-name="CBC Ottawa" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="5" tvg-country="CA" group-title="CA | National",CBC Ottawa
+https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8
+#EXTINF:-1 tvg-id="CBMTDT.ca" tvg-name="CBC Montreal" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="6" tvg-country="CA" group-title="CA | National",CBC Montreal
+https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8
+#EXTINF:-1 tvg-id="CBWTDT.ca" tvg-name="CBC Winnipeg" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="7" tvg-country="CA" group-title="CA | National",CBC Winnipeg
+https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8
+#EXTINF:-1 tvg-id="CBHTDT.ca" tvg-name="CBC Halifax" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="8" tvg-country="CA" group-title="CA | National",CBC Halifax
+https://cbcrclinear-tor.akamaized.net/hls/live/2042758/CBCRCLINEAR_TOR_4/master5.m3u8
+#EXTINF:-1 tvg-id="CBKTDT.ca" tvg-name="CBC Regina" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="9" tvg-country="CA" group-title="CA | National",CBC Regina
+https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8
+#EXTINF:-1 tvg-id="CBNTDT.ca" tvg-name="CBC St. John's" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="10" tvg-country="CA" group-title="CA | National",CBC St. John's
+https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8
+#EXTINF:-1 tvg-id="CBETDT.ca" tvg-name="CBC Windsor" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="11" tvg-country="CA" group-title="CA | National",CBC Windsor
+https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTDT.ca" tvg-name="CBC Charlottetown" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="12" tvg-country="CA" group-title="CA | National",CBC Charlottetown
+https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8
+#EXTINF:-1 tvg-id="CBATDT.ca" tvg-name="CBC Fredericton" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="13" tvg-country="CA" group-title="CA | National",CBC Fredericton
+https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8
+#EXTINF:-1 tvg-id="CFYKDT.ca" tvg-name="CBC Yellowknife" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="14" tvg-country="CA" group-title="CA | National",CBC Yellowknife
+https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8
+#EXTINF:-1 tvg-id="CFTODT.ca" tvg-name="CTV Toronto" tvg-logo="https://i.imgur.com/qOutOWN.png" tvg-chno="15" tvg-country="CA" group-title="CA | National",CTV Toronto
+http://stream.cammonitorplus.net/1712/index.m3u8
+#EXTINF:-1 tvg-id="CTV2Atlantic.ca" tvg-name="CTV 2 Atlantic" tvg-logo="https://i.imgur.com/qOutOWN.png" tvg-chno="16" tvg-country="CA" group-title="CA | National",CTV 2 Atlantic
+http://stream.cammonitorplus.net/1731/index.m3u8
+#EXTINF:-1 tvg-id="CHCHDT.ca" tvg-name="CHCH Hamilton" tvg-logo="https://i.imgur.com/jYSXaga.png" tvg-chno="17" tvg-country="CA" group-title="CA | National",CHCH Hamilton
+http://185.246.209.113/CHCHHD/index.m3u8
+#EXTINF:-1 tvg-id="CJONDT.ca" tvg-name="NTV Newfoundland" tvg-logo="https://i.imgur.com/b8W3Aah.png" tvg-chno="18" tvg-country="CA" group-title="CA | National",NTV Newfoundland
+https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
+#EXTINF:-1 tvg-id="CBCNewsNetwork.ca" tvg-name="CBC News Network" tvg-logo="https://i.imgur.com/1EqQGKS.png" tvg-chno="19" tvg-country="CA" group-title="CA | News",CBC News Network
+https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CBC News Toronto" tvg-logo="https://i.imgur.com/1EqQGKS.png" tvg-chno="20" tvg-country="CA" group-title="CA | News",CBC News Toronto
+https://amagi-streams.akamaized.net/hls/live/2110961/cbctoronto/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CBC News BC" tvg-logo="https://i.imgur.com/1EqQGKS.png" tvg-chno="21" tvg-country="CA" group-title="CA | News",CBC News BC
+https://amagi-streams.akamaized.net/hls/live/2110960/cbcnewsbc/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CBC News Explore" tvg-logo="https://i.imgur.com/1EqQGKS.png" tvg-chno="22" tvg-country="CA" group-title="CA | News",CBC News Explore
+https://amagi-streams.akamaized.net/hls/live/2110962/cbcexplore/master.m3u8
+#EXTINF:-1 tvg-id="CP24.ca" tvg-name="CP24" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/cp24-ca.png" tvg-chno="23" tvg-country="CA" group-title="CA | News",CP24
+https://tvsen6.aynaott.com/cp24/index.m3u8
+#EXTINF:-1 tvg-id="BNNBloomberg.ca" tvg-name="BNN Bloomberg" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/bnn-bloomberg-ca.png" tvg-chno="24" tvg-country="CA" group-title="CA | News",BNN Bloomberg
+https://pe-ak-lp01a-9c9media.akamaized.net/live/News1BNNDigi/p/dash/00000001/1bba52dc66e4c68e/manifest.mpd
+#EXTINF:-1 tvg-id="CIIIDT.ca" tvg-name="Global News National" tvg-logo="https://i.imgur.com/IpfmG93.png" tvg-chno="25" tvg-country="CA" group-title="CA | News",Global News National
+https://jmp2.uk/plu-62cbef9ebb857100072fc187.m3u8
+#EXTINF:-1 tvg-id="CIIIDT.ca" tvg-name="Global News Toronto" tvg-logo="https://i.imgur.com/IpfmG93.png" tvg-chno="26" tvg-country="CA" group-title="CA | News",Global News Toronto
+https://jmp2.uk/plu-62cc00b3b821cf00070f82c3.m3u8
+#EXTINF:-1 tvg-id="CHANDT.ca" tvg-name="Global News BC" tvg-logo="https://i.imgur.com/IpfmG93.png" tvg-chno="27" tvg-country="CA" group-title="CA | News",Global News BC
+https://jmp2.uk/plu-62cbf063257170000724590c.m3u8
+#EXTINF:-1 tvg-id="CICTDT.ca" tvg-name="Global News Calgary" tvg-logo="https://i.imgur.com/IpfmG93.png" tvg-chno="28" tvg-country="CA" group-title="CA | News",Global News Calgary
+https://jmp2.uk/plu-62cbf23dcfb48300077f8348.m3u8
+#EXTINF:-1 tvg-id="CITVDT.ca" tvg-name="Global News Edmonton" tvg-logo="https://i.imgur.com/IpfmG93.png" tvg-chno="29" tvg-country="CA" group-title="CA | News",Global News Edmonton
+https://jmp2.uk/plu-62cbf2de1fba5f0007e47d9c.m3u8
+#EXTINF:-1 tvg-id="CIHFDT.ca" tvg-name="Global News Halifax" tvg-logo="https://i.imgur.com/IpfmG93.png" tvg-chno="30" tvg-country="CA" group-title="CA | News",Global News Halifax
+https://jmp2.uk/plu-62cbf398b8e02600071deda5.m3u8
+#EXTINF:-1 tvg-id="CKMIDT.ca" tvg-name="Global News Montreal" tvg-logo="https://i.imgur.com/IpfmG93.png" tvg-chno="31" tvg-country="CA" group-title="CA | News",Global News Montreal
+https://jmp2.uk/plu-62cbfbd6ad95670007f567af.m3u8
+#EXTINF:-1 tvg-id="CFREDT.ca" tvg-name="Global News Regina" tvg-logo="https://i.imgur.com/IpfmG93.png" tvg-chno="32" tvg-country="CA" group-title="CA | News",Global News Regina
+https://jmp2.uk/plu-62cbff53ca8f2200080253b5.m3u8
+#EXTINF:-1 tvg-id="CFSKDT.ca" tvg-name="Global News Saskatoon" tvg-logo="https://i.imgur.com/IpfmG93.png" tvg-chno="33" tvg-country="CA" group-title="CA | News",Global News Saskatoon
+https://jmp2.uk/plu-62cc00359cb58900088dc840.m3u8
+#EXTINF:-1 tvg-id="CKNDDT.ca" tvg-name="Global News Winnipeg" tvg-logo="https://i.imgur.com/IpfmG93.png" tvg-chno="34" tvg-country="CA" group-title="CA | News",Global News Winnipeg
+https://jmp2.uk/plu-62cc0120880c890007191016.m3u8
+#EXTINF:-1 tvg-id="CHBCDT.ca" tvg-name="Global News Okanagan" tvg-logo="https://i.imgur.com/IpfmG93.png" tvg-chno="35" tvg-country="CA" group-title="CA | News",Global News Okanagan
+https://jmp2.uk/plu-62cbfc572dc3750007a493ce.m3u8
+#EXTINF:-1 tvg-id="CKWSDT.ca" tvg-name="Global News Kingston" tvg-logo="https://i.imgur.com/IpfmG93.png" tvg-chno="36" tvg-country="CA" group-title="CA | News",Global News Kingston
+https://jmp2.uk/plu-62cbf4964446e2000742073e.m3u8
+#EXTINF:-1 tvg-id="CHEXDT.ca" tvg-name="Global News Peterborough" tvg-logo="https://i.imgur.com/IpfmG93.png" tvg-chno="37" tvg-country="CA" group-title="CA | News",Global News Peterborough
+https://jmp2.uk/plu-62cbfcd8c2db990007861e43.m3u8
+#EXTINF:-1 tvg-id="CISADT.ca" tvg-name="Global News Lethbridge" tvg-logo="https://i.imgur.com/IpfmG93.png" tvg-chno="38" tvg-country="CA" group-title="CA | News",Global News Lethbridge
+https://jmp2.uk/plu-62cbf7439cb58900088dc77b.m3u8
+#EXTINF:-1 tvg-id="CityNewsToronto.ca" tvg-name="CityNews Toronto" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/citynews-ca.png" tvg-chno="39" tvg-country="CA" group-title="CA | News",CityNews Toronto
+https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
+#EXTINF:-1 tvg-id="CityNewsVancouver.ca" tvg-name="CityNews Vancouver" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/citynews-ca.png" tvg-chno="40" tvg-country="CA" group-title="CA | News",CityNews Vancouver
+https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
+#EXTINF:-1 tvg-id="CityNewsCalgary.ca" tvg-name="CityNews Calgary" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/citynews-ca.png" tvg-chno="41" tvg-country="CA" group-title="CA | News",CityNews Calgary
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
+#EXTINF:-1 tvg-id="CityNewsEdmonton.ca" tvg-name="CityNews Edmonton" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/citynews-ca.png" tvg-chno="42" tvg-country="CA" group-title="CA | News",CityNews Edmonton
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2Mbps.m3u8
+#EXTINF:-1 tvg-id="CPACEnglish.ca" tvg-name="CPAC (English)" tvg-logo="https://i.imgur.com/AbdFD0S.png" tvg-chno="43" tvg-country="CA" group-title="CA | News",CPAC (English)
+https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CNV Montreal" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/cnv-ca.png" tvg-chno="44" tvg-country="CA" group-title="CA | News",CNV Montreal
+https://media1.radioservers.biz:1936/cnv/cnv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CBC Comedy" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="45" tvg-country="CA" group-title="CA | Entertainment",CBC Comedy
+https://amagi-streams.akamaized.net/hls/live/2110963/cbccomedy/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CBC Heartland" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="46" tvg-country="CA" group-title="CA | Entertainment",CBC Heartland
+https://amagi-streams.akamaized.net/hls/live/2113391/cbcheartland/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CBC Murdoch Mysteries" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="47" tvg-country="CA" group-title="CA | Entertainment",CBC Murdoch Mysteries
+https://amagi-streams.akamaized.net/hls/live/2113390/cbcmurdoch/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Schitt's Creek Channel" tvg-logo="https://i.imgur.com/H5yEbxf.png" tvg-chno="48" tvg-country="CA" group-title="CA | Entertainment",Schitt's Creek Channel
+https://amagi-streams.akamaized.net/hls/live/2120484/schittscreek/master.m3u8
+#EXTINF:-1 tvg-id="CottageLife.ca" tvg-name="Cottage Life" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/cottage-life-ca.png" tvg-chno="49" tvg-country="CA" group-title="CA | Entertainment",Cottage Life
+http://185.246.209.113/CottageLife/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="T+E" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/t-e-ca.png" tvg-chno="50" tvg-country="CA" group-title="CA | Entertainment",T+E
+http://185.246.209.113/T+E/index.m3u8
+#EXTINF:-1 tvg-id="CTVLifeChannel.ca" tvg-name="CTV Life Channel" tvg-logo="https://i.imgur.com/qOutOWN.png" tvg-chno="51" tvg-country="CA" group-title="CA | Entertainment",CTV Life Channel
+http://185.246.209.113/ANIMALPLANETHD/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Gusto TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/gusto-tv-ca.png" tvg-chno="52" tvg-country="CA" group-title="CA | Entertainment",Gusto TV
+https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_GustoTV/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/love-nature-ca.png" tvg-chno="53" tvg-country="CA" group-title="CA | Entertainment",Love Nature
+https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Knowledge Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/knowledge-network-ca.png" tvg-chno="54" tvg-country="CA" group-title="CA | Entertainment",Knowledge Network
+https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Super Channel Hearties" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/super-channel-ca.png" tvg-chno="55" tvg-country="CA" group-title="CA | Entertainment",Super Channel Hearties
+https://jmp2.uk/plu-6729d651c7626f0008b5dacf.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Haunt TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/haunt-tv-ca.png" tvg-chno="56" tvg-country="CA" group-title="CA | Entertainment",Haunt TV
+https://blueantmediacanada-haunttv-samsungca.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Homeful" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/homeful-ca.png" tvg-chno="57" tvg-country="CA" group-title="CA | Entertainment",Homeful
+https://jmp2.uk/plu-62e92967cd663f0007e604fd.m3u8
+#EXTINF:-1 tvg-id="MHZ.ca" tvg-name="MHZ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/mhz-ca.png" tvg-chno="58" tvg-country="CA" group-title="CA | Entertainment",MHZ
+https://mhz-samsung-linear-ca.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DryBar Comedy" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/drybar-comedy-ca.png" tvg-chno="59" tvg-country="CA" group-title="CA | Entertainment",DryBar Comedy
+https://drybar-drybarcomedy-1-ca.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="People Are Awesome" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/people-are-awesome-ca.png" tvg-chno="60" tvg-country="CA" group-title="CA | Entertainment",People Are Awesome
+https://jukin-peopleareawesome-2-ca.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="The Jack Hanna Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/jack-hanna-ca.png" tvg-chno="61" tvg-country="CA" group-title="CA | Entertainment",The Jack Hanna Channel
+https://littonjackhannah-samsungca.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="InWonder" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/inwonder-ca.png" tvg-chno="62" tvg-country="CA" group-title="CA | Entertainment",InWonder
+https://inwonder-samsung-canada.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Amazing Discoveries TV" tvg-logo="" tvg-chno="63" tvg-country="CA" group-title="CA | Entertainment",Amazing Discoveries TV
+https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CBC Kids" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/cbc-kids-ca.png" tvg-chno="64" tvg-country="CA" group-title="CA | Kids",CBC Kids
+https://amagi-streams.akamaized.net/hls/live/2120483/cbckids/master.m3u8
+#EXTINF:-1 tvg-id="TVOKids.ca" tvg-name="TVOKids" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tvokids-ca.png" tvg-chno="65" tvg-country="CA" group-title="CA | Kids",TVOKids
+https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlbmMiOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRocGFwdG9rZW4iLCJhdWQiOlsixNTM2NDYwMjAwMSJdLCJqdGkiOiI2MzY5ODUxNjIwMTEyIn0.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="CHCOTV.ca" tvg-name="CHCO-TV Saint John" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/chco-tv-ca.png" tvg-chno="66" tvg-country="CA" group-title="CA | Regional",CHCO-TV Saint John
+https://temp4.isilive.ca/live/CHCOTV/live/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CFJC Kamloops" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/cfjc-today-ca.png" tvg-chno="67" tvg-country="CA" group-title="CA | Regional",CFJC Kamloops
+#EXTVLCOPT:http-referrer=https://cfjctoday.com/
+https://videostream.jpbgdigital.com/CFJCTV.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CKPG Prince George" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/ckpg-today-ca.png" tvg-chno="68" tvg-country="CA" group-title="CA | Regional",CKPG Prince George
+#EXTVLCOPT:http-referrer=https://ckpgtoday.ca/
+https://videostream.jpbgdigital.com/CKPGTV.m3u8
+#EXTINF:-1 tvg-id="Toronto360.tv" tvg-name="Toronto 360 TV" tvg-logo="https://i.imgur.com/PkWndsv.png" tvg-chno="69" tvg-country="CA" group-title="CA | Regional",Toronto 360 TV
+http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="APTN Beyond" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/aptn-ca.png" tvg-chno="70" tvg-country="CA" group-title="CA | Indigenous",APTN Beyond
+https://jmp2.uk/plu-68b9afd66985e192657a2b7f.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Uvagut TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/uvagut-tv-ca.png" tvg-chno="71" tvg-country="CA" group-title="CA | Indigenous",Uvagut TV
+#EXTVLCOPT:http-referrer=https://www.uvagut.tv/
+https://hls.uvagut.tv/hls/uvagut/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="The Weather Network" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/the-weather-network-ca.png" tvg-chno="72" tvg-country="CA" group-title="CA | Utility",The Weather Network
+https://jmp2.uk/plu-63da370e2e477400081cf8b6.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TSC Shopping" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/canada/tsc-ca.png" tvg-chno="73" tvg-country="CA" group-title="CA | Utility",TSC Shopping
+https://tscamd.akamaized.net/hls/live/503340/TSCLive/master.m3u8
+#EXTINF:-1 tvg-id="LegislativeAssemblyofOntario.ca" tvg-name="Legislative Assembly of Ontario" tvg-logo="" tvg-chno="74" tvg-country="CA" group-title="CA | Government",Legislative Assembly of Ontario
+https://temp3.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
